@@ -1,5 +1,5 @@
 Fullstack engineer from Zagreb 🇭🇷, currently at **Comsysto Reply**.  
-Bachelor of Computer Engineering with a focus on mobile and backend development.
+Bachelor of Computer Engineering.
  
 ## 🛠 Tech Stack
  
